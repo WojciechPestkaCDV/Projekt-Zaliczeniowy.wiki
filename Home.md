@@ -8,7 +8,7 @@
 
 *  `Console.WriteLine("1. Show assortment in category Electronics.");`
 
-*  `Console.WriteLine("2. Show the assortment in the Food category.");`
+*  `Console.WriteLine("2. Show the assortment in the Game category.");`
 
 *  `Console.WriteLine("3. Go to payment");`
 

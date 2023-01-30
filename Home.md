@@ -57,7 +57,7 @@ w pliku **ICategory** znajduje się interfejs **ICategory** definiuje dwie metod
 * `"GetProductFromAtIndex(Index index)"` - która ma zwracać produkt na podanym indeksie.
 * `"DisplayProducts()"` - która ma wyświetlać produkty.
 
-4.6. W pliku **IProduct** znajduje się interfejs "IProduct" definiuje trzy elementy:
+W pliku **IProduct** znajduje się interfejs "IProduct" definiuje trzy elementy:
 
 * Właściwość `"Name"` z get i set, która pozwala na uzyskanie i ustawienie nazwy produktu.
 * Właściwość `"Price"` z get i set, która pozwala na uzyskanie i ustawienie ceny produktu.

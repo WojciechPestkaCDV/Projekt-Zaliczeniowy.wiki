@@ -65,7 +65,8 @@ w pliku **ICategory** znajduje się interfejs **ICategory** definiuje dwie metod
 
 4.7. Folder Models zawiera trzy podfoldery: 
 
-* **Catergories** w którym znajdują się **ElecetronicCategory.cs** zawierający klasę "ElectronicCategory", która jest implementacją interfejsu **ICategory**. Klasa ta zawiera listę produktów "Products", metodę "GetProductFromAtIndex" do pobierania produktu z listy na podstawie indeksu, metodę "RemoveProductAtIndex" do usuwania produktu z listy na podstawie indeksu, i metodę "DisplayProducts" do wyświetlania produktów z listy.
+* **Catergories** 
+** w którym znajdują się **ElecetronicCategory.cs** zawierający klasę "ElectronicCategory", która jest implementacją interfejsu **ICategory**. Klasa ta zawiera listę produktów "Products", metodę "GetProductFromAtIndex" do pobierania produktu z listy na podstawie indeksu, metodę "RemoveProductAtIndex" do usuwania produktu z listy na podstawie indeksu, i metodę "DisplayProducts" do wyświetlania produktów z listy.
 
 * GameCategory.cs zawierający klasę "GameCategory" z interfejsem "ICategory". Klasa ta reprezentuje kategorię produktów żywnościowych, składającą się z listy produktów. Zawiera ona metody wyświetlające produkty DisplayProducts(), usuwające produkty na podstawie indeksu RemoveProductAtIndex(Index index), oraz pozwalającą na pobranie produktu na podstawie indeksu GetProductFromAtIndex(Index index).
 

@@ -1,4 +1,4 @@
-1. Plik** Program.cs** jest podstawowym plikiem w którym znajduje się główna pętla programu. Wyświetla on zapytanie z to czy mamy się zalogować jako klient czy właściciel. Znajduje się tam odniesienie do **UserAction** który pozwala na wpisanie jakieś wartości. Wartości które oczekujemy to 0 lub 1 w innym przypadku wypisze błąd i poprosi o ponowne wpisanie.
+1. Plik **Program.cs** jest podstawowym plikiem w którym znajduje się główna pętla programu. Wyświetla on zapytanie z to czy mamy się zalogować jako klient czy właściciel. Znajduje się tam odniesienie do **UserAction** który pozwala na wpisanie jakieś wartości. Wartości które oczekujemy to 0 lub 1 w innym przypadku wypisze błąd i poprosi o ponowne wpisanie.
 
 2. W program.cs znajduje się “IF” który sprawdza co wybraliśmy i jeśli wybraliśmy 0 ( w tym przypadku uruchomi panel klienta przechodząc do pliku **Customer.c**s ) czy wybraliśmy 1 ( w tym przypadku uruchomi panel właściciela przechodząc do pliku **Owner.cs** ). 
 

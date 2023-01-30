@@ -122,7 +122,6 @@ MockStock() jest metodą która jest wywołana tylko raz, przy pierwszym odwoła
 
 
 
-Nasz kod jest ekwiwalentem wody święconej 
 
 https://www.youtube.com/watch?v=gfkTfcpWqAY&ab_channel=ProgrammingwithMosh
 
@@ -135,3 +134,5 @@ https://learn.microsoft.com/pl-pl/dotnet/csharp/language-reference/keywords/inte
 https://www.w3schools.com/cs/cs_classes.php
 
 https://learn.microsoft.com/pl-pl/dotnet/csharp/language-reference/keywords/class
+
+Nasz kod jest ekwiwalentem wody święconej 
